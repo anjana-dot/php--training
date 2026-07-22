@@ -1,0 +1,12 @@
+variable
+print
+datatypes
+condition
+array
+loops
+functions
+oop
+
+
+MVC-MODEL VIEW CONTROLLER
+browser -> internet -> routes -> Controller -> model -> database -> controller -> view -> browser 
